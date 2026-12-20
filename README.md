@@ -1,2 +1,1 @@
-# mysub
-域名
+hello world gaily
