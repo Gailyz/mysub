@@ -1,5 +1,12 @@
 {
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
   "sites": [],
+  "lives": [],
   "parses": [],
-  "lives": []
+  "flags": [],
+  "rules": [],
+  "doh": [],
+  "ads": []
 }

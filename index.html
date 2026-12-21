@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaily 订阅</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1115;color:#e8eaf0;font-family:system-ui,"Microsoft YaHei",sans-serif}
+  .card{max-width:520px;width:90%;padding:32px;border-radius:16px;background:#171a21;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+  h1{margin:0 0 8px;font-size:22px}
+  p{color:#9aa3b2;line-height:1.7;margin:6px 0}
+  code{background:#0f1115;padding:2px 6px;border-radius:6px;color:#7fd1ff;word-break:break-all;font-size:13px}
+  a.btn{display:inline-block;margin-top:18px;padding:10px 18px;border-radius:10px;background:#3b82f6;color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Gaily 订阅服务</h1>
+    <p>订阅文件地址：</p>
+    <p><code id="sub"></code></p>
+    <p>把这个地址填进支持订阅的 App 里即可。</p>
+    <a class="btn" id="dl" href="config.json">查看订阅文件</a>
+  </div>
+  <script>
+    document.getElementById('sub').textContent = location.origin + '/config.json';
+  </script>
+</body>
+</html>
