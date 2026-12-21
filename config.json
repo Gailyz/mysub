@@ -2,7 +2,17 @@
   "spider": "",
   "wallpaper": "",
   "logo": "",
-  "sites": [],
+  "sites": [
+    {
+      "key": "mysite",
+      "name": "我的站点",
+      "type": 1,
+      "api": "https://gaily.bot.cd/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
   "lives": [],
   "parses": [],
   "flags": [],
